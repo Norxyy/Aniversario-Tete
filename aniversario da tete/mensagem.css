@@ -1,0 +1,180 @@
+body {
+  background: linear-gradient(135deg, #ff008c, #ffffff);
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  color: white;
+}
+
+.container {
+  max-width: 700px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255,0,150,0.5);
+  text-align: center;
+}
+
+/* TÍTULO COM GLOW E HOVER */
+.titulo {
+  font-size: 40px;
+  font-weight: 900;
+  margin-bottom: 25px;
+  color: #ffffff;
+  text-shadow: 0 0 18px #ff4db0, 0 0 30px #ffffff;
+  transition: .3s;
+}
+
+.titulo:hover {
+  transform: scale(1.08);
+  color: #ff008c;
+  text-shadow: 0 0 18px #ffffff, 0 0 30px #ff4db0;
+}
+
+.texto {
+  font-size: 20px;
+  line-height: 1.6;
+  font-weight: 500;
+  margin-bottom: 40px;
+  color: #ffffff;
+  text-shadow: 
+      0 0 8px #ff4db0,
+      0 0 12px #ff4db0,
+      0 0 18px #ff4db0;
+  transition: .3s;
+}
+
+
+
+/* PLAYER */
+.player-box {
+  margin-top: 15px;
+  margin-bottom: 40px;
+}
+
+/* CARROSSEL */
+.carrossel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 35px;
+}
+
+.carrossel-viewport {
+  width: 250px;
+  height: 250px;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(255,0,150,0.4);
+}
+
+.carrossel-track {
+  display: flex;
+  transition: transform .4s ease-in-out;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-width: 250px;
+  height: 250px;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(5px);
+  border-radius: 15px;
+  padding: 10px;
+  text-align: center;
+  color: #fff;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card p {
+  margin: 8px auto 0;
+  padding: 0 5px;
+  font-size: 16px;
+  color: #ffffff;
+  font-weight: 600;
+  line-height: 1.2;
+  word-wrap: break-word;       /* quebra linha */
+  white-space: normal;         /* evita texto cortado */
+  text-shadow: 0 0 10px #ff4db0, 0 0 20px #ff4db0;
+  transition: .3s;
+}
+
+.card p:hover {
+  color: #ff008c;
+  text-shadow: 0 0 10px #ffffff, 0 0 20px #ffffff;
+}
+
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.btn-car {
+  background: #ff008c;
+  color: white;
+  border: none;
+  font-size: 22px;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.btn-car:hover {
+  background: white;
+  color: #ff008c;
+  transform: scale(1.1);
+}
+
+.btn-voltar {
+  background: #ff008c;
+  padding: 12px 28px;
+  border-radius: 40px;
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.btn-voltar:hover {
+  background: white;
+  color: #ff008c;
+  transform: scale(1.07);
+}
+
+.carrossel-track {
+  display: flex;
+}
+
+.card {
+  width: 250px !important; /* força a largura correta */
+}
+.card p {
+  color: #ffffff;
+  font-weight: 600;
+  margin-top: 8px;
+  text-shadow: 0 0 10px #ff4db0, 0 0 20px #ff4db0;
+  transition: .3s;
+}
+
+/* HOVER — inverte as cores */
+.card p:hover {
+  color: #ff008c;
+  text-shadow: 0 0 10px #ffffff, 0 0 20px #ffffff;
+}
